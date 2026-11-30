@@ -3,10 +3,16 @@
   "type": "image",
   "date": "2026-11-30",
   "cover": "cover.jpg",
-  "coverAlt": "Layers of terracotta sand dunes in the evening light",
-  "description": "An AI-generated landscape study of wind-shaped dunes and the shadows between them.",
+  "coverAlt": "暮色下层层叠叠的红褐色沙丘",
+  "description": "一组由 AI 生成的沙丘习作，记录风塑地貌和暮光下的阴影。",
   "images": [
-    {"file": "dunes.jpg", "alt": "Wind-shaped sand dunes seen at dusk"},
-    {"file": "ridge.jpg", "alt": "A close crop of the wind-sculpted ridges"}
+    {
+      "file": "dunes.jpg",
+      "alt": "黄昏时被风塑形的沙丘"
+    },
+    {
+      "file": "ridge.jpg",
+      "alt": "沙丘脊线与风纹的局部"
+    }
   ]
 }

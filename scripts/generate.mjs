@@ -5,7 +5,7 @@ const root = resolve('public/works');
 const base = process.env.PAGES_BASE || '/';
 if (!/^\/(?:[a-z0-9._-]+\/)*$/i.test(base)) throw new Error('Invalid PAGES_BASE');
 
-const labels = { image: 'Image', model: '3D Model', demo: 'Interactive' };
+const labels = { image: '图片', model: '3D 模型', demo: '交互项目' };
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
@@ -59,7 +59,7 @@ projects.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.s
 
 function layout(title, description, body) {
   return `<!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -74,7 +74,7 @@ function layout(title, description, body) {
     <a class="header-link" href="https://github.com/jovi/collections">GitHub</a>
   </div></header>
   ${body}
-  <footer class="site-footer"><div class="wrap footer-inner"><span>Collections</span><a href="https://github.com/jovi/collections/blob/main/README.md">Add a project</a></div></footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>Collections</span><a href="https://github.com/jovi/collections/blob/main/README.md">添加作品</a></div></footer>
 </body>
 </html>`;
 }
@@ -96,22 +96,22 @@ function detail(project) {
   let content;
   if (type === 'image') {
     content = `<div class="image-series">${project.images.map(({ file, alt }) => `
-      <a class="image-zoom" href="${url(slug, file)}" aria-label="Enlarge image: ${escape(alt)}">
+      <a class="image-zoom" href="${url(slug, file)}" aria-label="放大图片：${escape(alt)}">
         <img src="${url(slug, file)}" alt="${escape(alt)}" decoding="async">
       </a>`).join('')}</div>
-      <dialog class="lightbox" aria-label="Enlarged image"><button type="button" autofocus>Close</button><img alt=""></dialog>`;
+      <dialog class="lightbox" aria-label="图片预览"><button type="button" autofocus>关闭</button><img alt=""></dialog>`;
   } else if (type === 'model') {
     content = `<div class="model" data-model="${url(slug, project.model)}">
       <div class="model-poster">${coverImage}</div><div class="model-stage" hidden></div>
-      <div class="model-controls"><button type="button" data-load>Load 3D</button><button type="button" data-reset hidden>Reset view</button><span role="status"></span></div>
+      <div class="model-controls"><button type="button" data-load>加载 3D</button><button type="button" data-reset hidden>重置视角</button><span role="status"></span></div>
     </div>`;
   } else {
     const demoUrl = project.demo.startsWith('/') ? `${base}${project.demo.slice(1)}` : url(slug, project.demo);
-    content = `<a class="demo-cover" href="${demoUrl}" aria-label="Run demo: ${escape(title)}">${coverImage}</a>
-      <p><a class="action" href="${demoUrl}">Run demo</a></p>`;
+    content = `<a class="demo-cover" href="${demoUrl}" aria-label="运行演示：${escape(title)}">${coverImage}</a>
+      <p><a class="action" href="${demoUrl}">运行演示</a></p>`;
   }
   return layout(`${title} · Collections`, description, `<main class="wrap detail">
-    <a class="back" href="${base}">All projects</a>
+    <a class="back" href="${base}">全部作品</a>
     <div class="detail-heading"><p class="type">${labels[type]}</p><h1>${escape(title)}</h1><p class="intro">${escape(description)}</p></div>
     ${content}
   </main>`);
@@ -120,17 +120,17 @@ function detail(project) {
 await rm('projects', { recursive: true, force: true });
 await mkdir('projects');
 const home = `<main class="wrap gallery">
-  <section class="hero"><h1>Collections<span>.</span></h1><p>Images, 3D objects, and experiments on the web.</p></section>
-  <section class="works" aria-label="Projects">
-    <div class="collection-bar"><div class="filters" role="group" aria-label="Filter by project type">
-      <button type="button" aria-pressed="true" data-filter="all">All work</button>
+  <section class="hero"><h1>Collections<span>.</span></h1><p>图片、3D 模型与网页交互作品。</p></section>
+  <section class="works" aria-label="作品">
+    <div class="collection-bar"><div class="filters" role="group" aria-label="按作品类型筛选">
+      <button type="button" aria-pressed="true" data-filter="all">全部</button>
       ${Object.entries(labels).map(([type, label]) => `<button type="button" aria-pressed="false" data-filter="${type}">${label}</button>`).join('')}
-    </div><p class="count" role="status">${projects.length} projects</p></div>
+    </div><p class="count" role="status">${projects.length} 件作品</p></div>
     <div class="grid">${projects.map(card).join('')}</div>
-    <p class="empty" ${projects.length ? 'hidden' : ''}>No projects in this category yet.</p>
+    <p class="empty" ${projects.length ? 'hidden' : ''}>此类别暂无作品。</p>
   </section>
 </main>`;
-await writeFile('index.html', layout('Collections', 'A gallery of images, 3D objects, and experiments on the web.', home));
+await writeFile('index.html', layout('Collections', '图片、3D 模型与网页交互作品。', home));
 await Promise.all(projects.map(async project => {
   const dir = `projects/${project.slug}`;
   await mkdir(dir);

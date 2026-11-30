@@ -38,10 +38,10 @@ function start() {
   let paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let previous = performance.now();
   let time = 0;
-  play.textContent = paused ? 'Play' : 'Pause';
+  play.textContent = paused ? '播放' : '暂停';
   play.addEventListener('click', () => {
     paused = !paused;
-    play.textContent = paused ? 'Play' : 'Pause';
+    play.textContent = paused ? '播放' : '暂停';
   });
 
   const resize = () => {
@@ -73,6 +73,6 @@ try {
   start();
 } catch (error) {
   console.error(error);
-  status.textContent = 'Wave Field requires a browser with WebGL enabled.';
+  status.textContent = '请使用已启用 WebGL 的浏览器运行 Wave Field。';
   document.querySelector('.controls')?.remove();
 }

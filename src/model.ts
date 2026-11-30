@@ -21,7 +21,7 @@ export async function mountModel(stage: HTMLElement, url: string) {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   stage.append(renderer.domElement);
   stage.hidden = false;
-  renderer.domElement.setAttribute('aria-label', 'Interactive 3D model');
+  renderer.domElement.setAttribute('aria-label', '可交互的 3D 模型');
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.minDistance = radius * 0.2;
   controls.maxDistance = radius * 20;

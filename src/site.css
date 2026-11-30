@@ -1,5 +1,5 @@
 :root {
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   color: #24241f;
   background: #f7f6f2;
   --ink: #24241f;
@@ -30,7 +30,7 @@ img { display: block; max-width: 100%; }
 .header-link:hover, .site-footer a:hover, .back:hover { color: var(--accent); }
 .hero { padding-block: clamp(46px, 8vw, 116px) clamp(42px, 6.2vw, 88px); }
 h1, h2, p { margin: 0; }
-.hero h1, .detail h1 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.075em; line-height: .96; }
+.hero h1, .detail h1 { font-family: Georgia, serif; font-weight: 400; letter-spacing: -.06em; line-height: .96; }
 .hero h1 { font-size: clamp(4rem, 10.2vw, 10rem); }
 .hero h1 span { color: var(--accent); }
 .hero p, .intro { color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.55; margin-top: 24px; }

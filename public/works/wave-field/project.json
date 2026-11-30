@@ -3,7 +3,7 @@
   "type": "demo",
   "date": "2026-11-28",
   "cover": "cover.jpg",
-  "coverAlt": "Luminous green points forming a rippling surface on a dark field",
-  "description": "A Three.js experiment in overlapping waves. Drag to orbit, scroll to zoom, and adjust the amplitude to reshape the surface.",
+  "coverAlt": "深色背景上的绿色发光点阵形成波浪",
+  "description": "用 Three.js 模拟叠加波形。拖动可旋转视角，滚动可缩放，调整振幅可以改变曲面起伏。",
   "demo": "/demos/wave-field/"
 }

@@ -3,7 +3,7 @@
   "type": "model",
   "date": "2026-11-29",
   "cover": "cover.jpg",
-  "coverAlt": "A sculptural blue loop with a twisting ribbon profile",
-  "description": "A continuous ribbon that turns through space. Orbit the model to see where the two edges meet.",
+  "coverAlt": "一条扭转成环的蓝色带状雕塑",
+  "description": "一条在空间中扭转的连续带状曲面。旋转模型，可以观察两侧边缘如何相接。",
   "model": "twist.glb"
 }

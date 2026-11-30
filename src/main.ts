@@ -11,7 +11,7 @@ for (const button of buttons) {
     for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
     for (const card of cards) card.hidden = filter !== 'all' && card.dataset.projectType !== filter;
     const visible = cards.filter(card => !card.hidden).length;
-    if (count) count.textContent = `${visible} ${visible === 1 ? 'project' : 'projects'}`;
+    if (count) count.textContent = `${visible} 件作品`;
     if (empty) empty.hidden = visible > 0;
   });
 }
@@ -44,7 +44,7 @@ if (model) {
 
   load.addEventListener('click', async () => {
     load.disabled = true;
-    status.textContent = 'Loading model…';
+    status.textContent = '正在加载模型…';
     try {
       const { mountModel } = await import('./model');
       const controls = await mountModel(stage, model.dataset.model!);
@@ -52,11 +52,11 @@ if (model) {
       load.hidden = true;
       reset.hidden = false;
       reset.addEventListener('click', controls.reset);
-      status.textContent = 'Drag to rotate. Scroll or pinch to zoom.';
+      status.textContent = '拖动旋转，滚动或双指缩放。';
     } catch (error) {
       console.error(error);
       load.disabled = false;
-      status.textContent = 'Could not load 3D. Check that WebGL is available and try again.';
+      status.textContent = '模型加载失败。请确认浏览器已启用 WebGL 后重试。';
     }
   });
 }
