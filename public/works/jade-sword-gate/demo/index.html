@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233360">
+  <title>云桃剑门 · Three.js</title>
+  <script type="module" crossorigin src="../../qinglan-trial/demo/assets/BufferGeometryUtils-LIbIVJ0i.js"></script>
+  <script type="module" crossorigin src="../../qinglan-trial/demo/assets/main-CzDrGDAK.js"></script>
+  <link rel="stylesheet" crossorigin href="../../qinglan-trial/demo/assets/main-BvI7cqey.css">
+</head>
+<body class="jade">
+  <main id="game" aria-label="云桃剑门 3D 游戏">
+    <header class="title"><span class="seal" aria-hidden="true">剑</span><div><p>云上桃园 · 剑门试炼</p><h1>云桃剑门</h1></div></header>
+    <aside class="quest" aria-label="当前任务">
+      <p class="eyebrow">剑门试炼</p>
+      <ul id="objectives"></ul>
+    </aside>
+    <div id="markers" aria-hidden="true"></div>
+    <div id="prompt" hidden></div>
+    <p id="notice" role="status"></p>
+    <div class="controls" aria-label="操作">
+      <span><kbd>W A S D</kbd> 行走</span><span><kbd>E</kbd> 交互</span>
+      <span><kbd>J</kbd> 挥剑</span><span id="cast"><kbd>Q</kbd> 御剑 <small id="cooldown"></small></span>
+      <span><kbd>R</kbd> 重开</span>
+    </div>
+  </main>
+</body>
+</html>

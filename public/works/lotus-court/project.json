@@ -1,0 +1,9 @@
+{
+  "title": "莲庭听瀑",
+  "type": "demo",
+  "date": "2026-12-01",
+  "description": "包含莲花殿、荷塘与瀑布的微缩庭院。通过拱桥收集灵晶，近身挥剑并释放远程剑技。WASD / E / J / Q / R 操作。",
+  "cover": "cover.jpg",
+  "coverAlt": "莲庭听瀑作品预览",
+  "demo": "demo/index.html"
+}

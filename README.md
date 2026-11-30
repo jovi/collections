@@ -32,3 +32,20 @@ npm run dev
 ## 示例
 
 Dune Studies 使用内置 ImageGen 生成了一张黄昏沙丘摄影风格的图像。组图中的第二张是同一图像的局部裁切。Twist Form 与 Wave Field 是为本站制作的示例。
+
+## 修仙游戏与 AI 美术合集
+
+已收录四个 Three.js 可运行关卡，以及 Godot 场景、Blender 源文件、AI 概念图、图生 3D 工作流和截图。
+
+| 关卡 | 运行网页 Demo | 源码与 Godot 场景 |
+| --- | --- | --- |
+| 青岚试剑 | [运行](https://jovi.github.io/collections/works/qinglan-trial/demo/index.html) | [项目目录](demos/game-arena) |
+| 云桃剑门 | [运行](https://jovi.github.io/collections/works/jade-sword-gate/demo/index.html) | [jade.tscn](demos/game-arena/godot-demo/jade.tscn) |
+| 浮翠灵屿 | [运行](https://jovi.github.io/collections/works/emerald-islet/demo/index.html) | [island.tscn](demos/game-arena/godot-demo/island.tscn) |
+| 莲庭听瀑 | [运行](https://jovi.github.io/collections/works/lotus-court/demo/index.html) | [lotus.tscn](demos/game-arena/godot-demo/lotus.tscn) |
+
+完整的编辑、运行和建模说明见 [game-arena README](demos/game-arena/README.md)。[art](demos/game-arena/art) 内含 Blender 模型、生成脚本、概念图、灯笼 GLB 和 ComfyUI 工作流，[screenshots](demos/game-arena/screenshots) 保存实机截图与迭代画面。
+
+网页作品采用相对资源路径，可在 GitHub Pages 子目录运行。重新构建网页演示时，在 demos/game-arena 下运行 npm --prefix three-demo ci 与 npm --prefix three-demo run build -- --base=./。将输出同步到 public/works/qinglan-trial/demo/，其余三个作品的 demo/index.html 引用这一目录下的共用资源。
+
+Godot 可从官方下载页安装，在 demos/game-arena 下使用 godot --path godot-demo 启动，添加 res://jade.tscn、res://island.tscn 或 res://lotus.tscn 可选择其他关卡。

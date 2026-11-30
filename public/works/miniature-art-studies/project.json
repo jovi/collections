@@ -1,0 +1,30 @@
+{
+  "title": "微缩岛屿美术与 Blender 渲染",
+  "type": "image",
+  "date": "2026-12-01",
+  "description": "AI 生成的概念参考和道具设定，以及 Blender 制作的微缩场景渲染。概念参考与实机截图分别展示。",
+  "cover": "cover.png",
+  "coverAlt": "微缩岛屿美术与 Blender 渲染作品预览",
+  "images": [
+    {
+      "file": "miniature-concept.png",
+      "alt": "微缩岛屿美术与 Blender 渲染 · miniature-concept"
+    },
+    {
+      "file": "links-awakening-diorama-render.png",
+      "alt": "微缩岛屿美术与 Blender 渲染 · links-awakening-diorama-render"
+    },
+    {
+      "file": "links-awakening-diorama-mcp-render.png",
+      "alt": "微缩岛屿美术与 Blender 渲染 · links-awakening-diorama-mcp-render"
+    },
+    {
+      "file": "lotus-court.jpg",
+      "alt": "微缩岛屿美术与 Blender 渲染 · lotus-court"
+    },
+    {
+      "file": "lotus_lantern_ref.png",
+      "alt": "微缩岛屿美术与 Blender 渲染 · lotus_lantern_ref"
+    }
+  ]
+}

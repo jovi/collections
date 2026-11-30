@@ -1,0 +1,1 @@
+var e=``+new URL(`island-disciple-Mr4DkDSw.glb`,import.meta.url).href;export{e as default};

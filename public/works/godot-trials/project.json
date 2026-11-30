@@ -1,0 +1,46 @@
+{
+  "title": "Godot 修仙试炼实机",
+  "type": "image",
+  "date": "2026-12-01",
+  "description": "Godot 版青岚试剑、云桃剑门、浮翠灵屿及莲庭听瀑的实机画面。场景与脚本收录在 demos/game-arena/godot-demo。",
+  "cover": "cover.png",
+  "coverAlt": "Godot 修仙试炼实机作品预览",
+  "images": [
+    {
+      "file": "qinglan-godot.png",
+      "alt": "Godot 修仙试炼实机 · qinglan-godot"
+    },
+    {
+      "file": "jade-godot.png",
+      "alt": "Godot 修仙试炼实机 · jade-godot"
+    },
+    {
+      "file": "island-godot.png",
+      "alt": "Godot 修仙试炼实机 · island-godot"
+    },
+    {
+      "file": "island-godot-refined.png",
+      "alt": "Godot 修仙试炼实机 · island-godot-refined"
+    },
+    {
+      "file": "lotus-godot.png",
+      "alt": "Godot 修仙试炼实机 · lotus-godot"
+    },
+    {
+      "file": "lotus-godot-v2.png",
+      "alt": "Godot 修仙试炼实机 · lotus-godot-v2"
+    },
+    {
+      "file": "lotus-godot-v3.png",
+      "alt": "Godot 修仙试炼实机 · lotus-godot-v3"
+    },
+    {
+      "file": "lotus-godot-hunyuan.png",
+      "alt": "Godot 修仙试炼实机 · lotus-godot-hunyuan"
+    },
+    {
+      "file": "lotus-godot-final.png",
+      "alt": "Godot 修仙试炼实机 · lotus-godot-final"
+    }
+  ]
+}

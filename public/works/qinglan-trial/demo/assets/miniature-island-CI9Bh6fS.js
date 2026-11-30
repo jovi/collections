@@ -1,0 +1,1 @@
+var e=``+new URL(`miniature-island-BYlk0Uth.glb`,import.meta.url).href;export{e as default};

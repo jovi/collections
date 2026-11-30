@@ -1,0 +1,9 @@
+{
+  "title": "青岚试剑",
+  "type": "demo",
+  "date": "2026-12-01",
+  "description": "低多边形修仙山谷。WASD 移动，E 采集或交付灵晶，J 挥剑，Q 释放御剑，R 重开。",
+  "cover": "cover.jpg",
+  "coverAlt": "青岚试剑作品预览",
+  "demo": "demo/index.html"
+}

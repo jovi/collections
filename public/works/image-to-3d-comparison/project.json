@@ -1,0 +1,18 @@
+{
+  "title": "图生 3D 灯笼模型对比",
+  "type": "image",
+  "date": "2026-12-01",
+  "description": "使用 ComfyUI 工作流生成灯笼道具，对比 TRELLIS.2 和 Hunyuan3D 的模型输出。工作流 JSON、生成脚本与各版 GLB 已随项目收录。",
+  "cover": "cover.png",
+  "coverAlt": "图生 3D 灯笼模型对比作品预览",
+  "images": [
+    {
+      "file": "comfy3d-model-comparison.png",
+      "alt": "图生 3D 灯笼模型对比 · comfy3d-model-comparison"
+    },
+    {
+      "file": "lotus_lantern_ref.png",
+      "alt": "图生 3D 灯笼模型对比 · lotus_lantern_ref"
+    }
+  ]
+}

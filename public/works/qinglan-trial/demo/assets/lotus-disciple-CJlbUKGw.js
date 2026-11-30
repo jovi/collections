@@ -1,0 +1,1 @@
+var e=``+new URL(`lotus-disciple-CbrDMrZH.glb`,import.meta.url).href;export{e as default};

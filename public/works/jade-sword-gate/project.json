@@ -1,0 +1,9 @@
+{
+  "title": "云桃剑门",
+  "type": "demo",
+  "date": "2026-12-01",
+  "description": "圆润卡通风格的桃园试炼，包含持剑角色、采集交互、近战剑桩和远程剑阵。WASD / E / J / Q / R 操作。",
+  "cover": "cover.jpg",
+  "coverAlt": "云桃剑门作品预览",
+  "demo": "demo/index.html"
+}

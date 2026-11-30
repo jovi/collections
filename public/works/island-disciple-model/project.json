@@ -1,0 +1,9 @@
+{
+  "title": "浮翠灵屿 · 持剑弟子",
+  "type": "model",
+  "date": "2026-12-01",
+  "description": "可旋转查看的 GLB 模型。对应源文件和生成流程见仓库 demos/game-arena。",
+  "cover": "cover.jpg",
+  "coverAlt": "浮翠灵屿 · 持剑弟子作品预览",
+  "model": "island-disciple.glb"
+}

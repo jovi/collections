@@ -1,0 +1,9 @@
+{
+  "title": "浮翠灵屿",
+  "type": "demo",
+  "date": "2026-12-01",
+  "description": "微缩岛屿修仙试炼，使用 Blender 导出的红瓦祠、果树、荷花池、石阶和分层岸线。WASD / E / J / Q / R 操作。",
+  "cover": "cover.jpg",
+  "coverAlt": "浮翠灵屿作品预览",
+  "demo": "demo/index.html"
+}

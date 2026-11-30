@@ -1,0 +1,1 @@
+var e=``+new URL(`lotus-court-Ddhlxbvn.glb`,import.meta.url).href;export{e as default};

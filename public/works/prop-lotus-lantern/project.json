@@ -1,0 +1,9 @@
+{
+  "title": "莲花灯笼 · 初始版本",
+  "type": "model",
+  "date": "2026-12-01",
+  "description": "可旋转查看的 GLB 模型。对应源文件和生成流程见仓库 demos/game-arena。",
+  "cover": "cover.png",
+  "coverAlt": "莲花灯笼 · 初始版本作品预览",
+  "model": "lotus_lantern.glb"
+}
