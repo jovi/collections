@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wave Field · Collections</title>
+  <script type="module" src="./main.ts"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #102420; color: #edf4e4; font: 1rem system-ui, sans-serif; }
+    a { color: inherit; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #scene { position: fixed; inset: 0; }
+    header { pointer-events: none; position: relative; padding: clamp(20px, 4vw, 42px); }
+    header a, .controls { pointer-events: auto; }
+    h1 { margin: .18em 0; font: 400 clamp(2.3rem, 7vw, 5rem) Georgia, serif; letter-spacing: -.06em; }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; width: fit-content; padding: 10px 12px; border-radius: 4px; background: #09241ce8; }
+    label { display: inline-flex; align-items: center; gap: 8px; }
+    input { accent-color: #b9e796; width: 95px; }
+    button { color: inherit; background: #294639; padding: .35em .65em; border: 1px solid #739282; border-radius: 4px; font: inherit; cursor: pointer; }
+    :focus-visible { outline: 2px solid #c8f3af; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <div id="scene"></div>
+  <header>
+    <a href="../../projects/wave-field/">Back to Wave Field</a>
+    <h1>Wave Field</h1>
+    <div class="controls">
+      <label>Amplitude <input id="amplitude" type="range" min="0" max="3" step=".05" value="1.35"></label>
+      <button id="play" type="button">Pause</button>
+    </div>
+    <p id="status" role="status"></p>
+  </header>
+</body>
+</html>

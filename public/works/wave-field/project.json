@@ -1,0 +1,9 @@
+{
+  "title": "Wave Field",
+  "type": "demo",
+  "date": "2026-11-28",
+  "cover": "cover.jpg",
+  "coverAlt": "Luminous green points forming a rippling surface on a dark field",
+  "description": "A Three.js experiment in overlapping waves. Drag to orbit, scroll to zoom, and adjust the amplitude to reshape the surface.",
+  "demo": "/demos/wave-field/"
+}

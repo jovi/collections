@@ -1,0 +1,9 @@
+{
+  "title": "Twist Form",
+  "type": "model",
+  "date": "2026-11-29",
+  "cover": "cover.jpg",
+  "coverAlt": "A sculptural blue loop with a twisting ribbon profile",
+  "description": "A continuous ribbon that turns through space. Orbit the model to see where the two edges meet.",
+  "model": "twist.glb"
+}
